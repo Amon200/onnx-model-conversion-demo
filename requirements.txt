@@ -1,0 +1,27 @@
+# ===============================================================
+# ONNX Interoperability Demo - Python Dependencies
+# ===============================================================
+# Tested with: Python 3.13.x on Windows (amd64)
+# Also compatible with: Python 3.10, 3.11, 3.12
+#
+# INSTALL ORDER MATTERS - install line by line to catch errors:
+#   pip install -r requirements.txt
+#
+# If onnx fails to build from source, force binary-only:
+#   pip install onnx==1.20.1 --only-binary=onnx
+# ===============================================================
+
+# --- Core ML Frameworks ---
+torch>=2.2.0
+numpy>=1.26.0
+
+# --- ONNX Ecosystem ---
+# onnx 1.20.1 ships abi3 wheels (cp312+), so cp313 installs without compiling
+onnx==1.20.1
+# onnxruntime 1.23.2 has native cp310-win_amd64 wheels (use 1.24.1 for cp311+)
+onnxruntime>=1.23.2
+# Required by torch>=2.10 for torch.onnx.export()
+onnxscript>=0.6.0
+
+# --- Visualization ---
+matplotlib>=3.7.0

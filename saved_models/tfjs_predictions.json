@@ -1,0 +1,46 @@
+[
+  {
+    "altitude_km": 0,
+    "predicted_density": 1.1896946430206299
+  },
+  {
+    "altitude_km": 5,
+    "predicted_density": 0.6808509826660156
+  },
+  {
+    "altitude_km": 10,
+    "predicted_density": 0.37879660725593567
+  },
+  {
+    "altitude_km": 15,
+    "predicted_density": 0.20835863053798676
+  },
+  {
+    "altitude_km": 20,
+    "predicted_density": 0.11317627131938934
+  },
+  {
+    "altitude_km": 25,
+    "predicted_density": 0.06287170946598053
+  },
+  {
+    "altitude_km": 30,
+    "predicted_density": 0.033139780163764954
+  },
+  {
+    "altitude_km": 35,
+    "predicted_density": 0.01643003523349762
+  },
+  {
+    "altitude_km": 40,
+    "predicted_density": 0.009934976696968079
+  },
+  {
+    "altitude_km": 45,
+    "predicted_density": 0.0034399032592773438
+  },
+  {
+    "altitude_km": 50,
+    "predicted_density": -0.00443616509437561
+  }
+]

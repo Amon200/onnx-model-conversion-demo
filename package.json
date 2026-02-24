@@ -1,0 +1,13 @@
+{
+  "name": "onnx-interop-demo",
+  "version": "1.0.0",
+  "description": "ONNX interoperability: TensorFlow.js <-> PyTorch via ONNX",
+  "scripts": {
+    "train": "node tfjs_train.js",
+    "validate": "node validate_onnx_node.js"
+  },
+  "dependencies": {
+    "@tensorflow/tfjs": "^4.22.0",
+    "onnxruntime-node": "^1.20.0"
+  }
+}

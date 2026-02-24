@@ -1,0 +1,17 @@
+{
+  "architecture": [
+    1,
+    32,
+    16,
+    1
+  ],
+  "activations": [
+    "relu",
+    "relu",
+    "linear"
+  ],
+  "input_normalization": {
+    "method": "divide_by_max",
+    "max_value": 50
+  }
+}
